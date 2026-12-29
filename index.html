@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MASKO connects customers with skilled professionals worldwide.">
+  <title>MASKO | Find Any Professional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">MASKO<span>.</span></a>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#professionals">Professionals</a>
+    <a href="#join">Become a Worker</a>
+  </nav>
+
+  <button class="nav-btn" onclick="registerWorker()">Join MASKO</button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-tag">THE WORLD'S SERVICE MARKETPLACE</span>
+
+    <h1>Find the right<br>professional for <span>any job.</span></h1>
+
+    <p>
+      Discover trusted professionals, explore services and connect
+      with skilled people anywhere in the world.
+    </p>
+
+    <div class="search-box">
+      <div class="search-field">
+        <label for="serviceSearch">What service do you need?</label>
+        <input id="serviceSearch" placeholder="Electrician, plumber, designer...">
+      </div>
+
+      <div class="search-field">
+        <label for="locationSearch">Where?</label>
+        <input id="locationSearch" placeholder="City or country">
+      </div>
+
+      <button onclick="searchProfessionals()">Search</button>
+    </div>
+
+    <div class="hero-stats">
+      <div><strong>Worldwide</strong><small>Service discovery</small></div>
+      <div><strong>All professions</strong><small>One marketplace</small></div>
+      <div><strong>One platform</strong><small>MASKO</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="services-section" id="services">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">EXPLORE OUR MARKETPLACE</span>
+      <h2>What do you need done?</h2>
+    </div>
+    <p>Explore different professions and services.</p>
+  </div>
+
+  <div class="categories">
+    <button class="category" onclick="filterCategory('Electrician')">
+      <span>⚡</span><b>Electricians</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Plumber')">
+      <span>🚰</span><b>Plumbers</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Carpenter')">
+      <span>🪚</span><b>Carpenters</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Construction')">
+      <span>🏗️</span><b>Construction</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Mechanic')">
+      <span>🚗</span><b>Mechanics</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Beauty')">
+      <span>💇</span><b>Beauty</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('IT')">
+      <span>💻</span><b>IT Services</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Cleaning')">
+      <span>🧹</span><b>Cleaning</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Painting')">
+      <span>🎨</span><b>Painting</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Transport')">
+      <span>🚚</span><b>Transport</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Repair')">
+      <span>🔧</span><b>Repairs</b>
+    </button>
+
+    <button class="category" onclick="filterCategory('Other')">
+      <span>🌍</span><b>Other Services</b>
+    </button>
+  </div>
+</section>
+
+<section class="professionals-section" id="professionals">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">DISCOVER TALENT</span>
+      <h2>Featured professionals</h2>
+    </div>
+    <button class="outline-btn" onclick="showAll()">View all</button>
+  </div>
+
+  <div id="workerList" class="worker-grid"></div>
+
+  <p id="noResults" class="no-results" hidden>
+    No matching professionals found. Try another service or location.
+  </p>
+</section>
+
+<section class="join-section" id="join">
+  <div>
+    <span class="eyebrow">GROW YOUR BUSINESS</span>
+    <h2>Your skills deserve<br>a worldwide audience.</h2>
+    <p>Join MASKO and let customers discover the services you offer.</p>
+  </div>
+
+  <button class="join-btn" onclick="registerWorker()">
+    Become a Professional →
+  </button>
+</section>
+
+<footer>
+  <a href="#" class="logo">MASKO<span>.</span></a>
+  <p>Connecting people with professionals worldwide.</p>
+  <small>© 2026 MASKO Marketplace</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
